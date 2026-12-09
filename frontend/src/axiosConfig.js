@@ -1,10 +1,12 @@
 
 import axios from 'axios';
 
-const REFRESH_URL = 'http://127.0.0.1:8000/api/token/refresh/';
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8000';
+
+const REFRESH_URL = `${API_BASE_URL}/api/token/refresh/`;
 
 let refreshPromise = null;
-
 // Automatically attach the latest Access Token
 axios.interceptors.request.use(
   (config) => {
