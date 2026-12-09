@@ -29,3 +29,6 @@ backend/blogs/
 # Database migration backups
 backend/mysql_data.json
 backend/mysql_data_utf8.json
+
+backend/bloghub_backup.json
+backend/bloghub_backup_utf8.json
