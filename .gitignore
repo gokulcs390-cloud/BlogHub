@@ -25,3 +25,7 @@ frontend/dist/
 .DS_Store
 Thumbs.db
 backend/blogs/
+
+# Database migration backups
+backend/mysql_data.json
+backend/mysql_data_utf8.json
